@@ -1,46 +1,375 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Random Page</title>
-    <style>
-        body {
-            font-family: Arial, sans-serif;
-            text-align: center;
-            background-color: #f0f0f0;
-            padding: 50px;
-        }
-        h1 {
-            color: #2c3e50;
-        }
-        p {
-            color: #34495e;
-            font-size: 18px;
-        }
-        button {
-            padding: 10px 20px;
-            font-size: 16px;
-            background-color: #e74c3c;
-            color: white;
-            border: none;
-            border-radius: 5px;
-            cursor: pointer;
-        }
-        button:hover {
-            background-color: #c0392b;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FF Diamond Hub • Instant Top-Up 2026</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <style>
+    :root {
+      --primary: #00f2ff;
+      --accent: #ff00aa;
+      --dark: #0d001a;
+      --glass: rgba(20, 20, 60, 0.22);
+      --glow: rgba(0, 242, 255, 0.4);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100dvh;
+      background: linear-gradient(135deg, #0d001a, #1a0033, #000d1a);
+      color: #e0f7ff;
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      overflow-x: hidden;
+    }
+
+    #particles-js {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+    }
+
+    header {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 1.2rem 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      backdrop-filter: blur(12px);
+      background: rgba(10, 5, 30, 0.4);
+      border-bottom: 1px solid rgba(0, 242, 255, 0.12);
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.8rem;
+      font-weight: 800;
+      background: linear-gradient(90deg, var(--primary), var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      text-shadow: 0 0 20px var(--glow);
+    }
+
+    nav a {
+      color: #e0f7ff;
+      text-decoration: none;
+      margin-left: 2.2rem;
+      font-weight: 500;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+      text-shadow: 0 0 15px var(--glow);
+    }
+
+    .hero {
+      height: 100dvh;
+      display: grid;
+      place-items: center;
+      text-align: center;
+      position: relative;
+      z-index: 2;
+      padding: 0 5%;
+    }
+
+    .hero h1 {
+      font-size: clamp(3.5rem, 8vw, 7rem);
+      font-weight: 900;
+      background: linear-gradient(90deg, #00f2ff, #ff00aa, #00f2ff);
+      background-size: 200% 200%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: gradient 8s ease infinite;
+      text-shadow: 0 0 60px rgba(0,242,255,0.6);
+      margin-bottom: 1.5rem;
+    }
+
+    @keyframes gradient {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .hero p {
+      font-size: 1.4rem;
+      max-width: 680px;
+      opacity: 0.9;
+      margin: 0 auto 2.5rem;
+    }
+
+    .btn-primary {
+      padding: 16px 48px;
+      font-size: 1.2rem;
+      font-weight: 700;
+      background: linear-gradient(45deg, #00f2ff, #ff00aa);
+      color: #000;
+      border: none;
+      border-radius: 50px;
+      cursor: pointer;
+      box-shadow: 0 10px 40px rgba(0,242,255,0.4);
+      transition: all 0.4s;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-6px) scale(1.05);
+      box-shadow: 0 20px 60px rgba(255,0,170,0.5);
+    }
+
+    .section {
+      padding: 8rem 5%;
+      position: relative;
+      z-index: 3;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 3.2rem;
+      margin-bottom: 4rem;
+      background: linear-gradient(90deg, var(--primary), #fff, var(--accent));
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .packs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2rem;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+
+    .pack-card {
+      background: var(--glass);
+      backdrop-filter: blur(16px);
+      border: 1px solid rgba(0,242,255,0.18);
+      border-radius: 24px;
+      padding: 2.2rem 1.8rem;
+      text-align: center;
+      transition: all 0.4s cubic-bezier(0.23,1,0.32,1);
+      transform-style: preserve-3d;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .pack-card:hover {
+      transform: translateY(-16px) rotateX(8deg) rotateY(10deg) scale(1.06);
+      box-shadow: 0 40px 100px rgba(0,0,0,0.6),
+                  0 0 60px rgba(0,242,255,0.3);
+    }
+
+    .popular::after {
+      content: "MOST POPULAR";
+      position: absolute;
+      top: 18px;
+      right: -45px;
+      background: #ff00aa;
+      color: white;
+      padding: 6px 60px;
+      font-size: 0.8rem;
+      font-weight: bold;
+      transform: rotate(45deg);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    }
+
+    .diamond-count {
+      font-size: 3.8rem;
+      font-weight: 900;
+      color: #fff;
+      text-shadow: 0 0 30px var(--primary);
+      margin: 1rem 0;
+    }
+
+    .price {
+      font-size: 2.1rem;
+      font-weight: 700;
+      color: #00ff9d;
+      margin: 1rem 0;
+    }
+
+    .bonus {
+      font-size: 1.1rem;
+      color: #ffd700;
+      margin-top: 0.8rem;
+    }
+
+    #calculator {
+      background: var(--glass);
+      backdrop-filter: blur(20px);
+      border: 1px solid rgba(0,242,255,0.2);
+      border-radius: 24px;
+      padding: 3rem;
+      max-width: 700px;
+      margin: 6rem auto;
+      text-align: center;
+    }
+
+    #calc-input {
+      width: 100%;
+      padding: 1.2rem;
+      font-size: 1.4rem;
+      background: rgba(255,255,255,0.06);
+      border: 1px solid rgba(0,242,255,0.3);
+      border-radius: 12px;
+      color: white;
+      margin: 1.5rem 0;
+    }
+
+    #result {
+      font-size: 2.4rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-top: 1.5rem;
+      min-height: 3rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 3rem;
+      background: rgba(0,0,0,0.4);
+      border-top: 1px solid rgba(0,242,255,0.1);
+      font-size: 0.95rem;
+      opacity: 0.8;
+    }
+  </style>
 </head>
 <body>
-    <h1>Welcome to Random Page!</h1>
-    <p>This is a small HTML demo with a button alert.</p>
-    <button onclick="showAlert()">Click Me</button>
 
-    <script>
-        function showAlert() {
-            alert("Hello! You clicked the button!");
-        }
-    </script>
+<div id="particles-js"></div>
+
+<header>
+  <div class="logo">FF DIAMOND HUB</div>
+  <nav>
+    <a href="#packs">Packs</a>
+    <a href="#calculator">Calculator</a>
+    <a href="#">Support</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div>
+    <h1>INSTANT DIAMOND TOP-UP</h1>
+    <p>Fast • Safe • Cheapest Price in 2026 • 100% Legit Delivery</p>
+    <button class="btn-primary" onclick="document.getElementById('packs').scrollIntoView({behavior:'smooth'})">
+      Top Up Now <i class="fas fa-rocket" style="margin-left:10px;"></i>
+    </button>
+  </div>
+</section>
+
+<section class="section" id="packs">
+  <h2>Choose Your Diamond Pack</h2>
+  <div class="packs-grid">
+    <div class="pack-card">
+      <div class="diamond-count">100 💎</div>
+      <div class="price">৳ ১২৫</div>
+      <div class="bonus">+5 Bonus</div>
+      <button class="btn-primary" style="margin-top:1.5rem; font-size:1.1rem; padding:12px 36px;">
+        Buy Now
+      </button>
+    </div>
+
+    <div class="pack-card popular">
+      <div class="diamond-count">510 💎</div>
+      <div class="price">৳ ৫৮০</div>
+      <div class="bonus">+50 Bonus + Elite Pass Trial</div>
+      <button class="btn-primary" style="margin-top:1.5rem; font-size:1.1rem; padding:12px 36px;">
+        Most Popular
+      </button>
+    </div>
+
+    <div class="pack-card">
+      <div class="diamond-count">1,080 💎</div>
+      <div class="price">৳ ১,১৫০</div>
+      <div class="bonus">+120 Bonus</div>
+      <button class="btn-primary" style="margin-top:1.5rem; font-size:1.1rem; padding:12px 36px;">
+        Buy Now
+      </button>
+    </div>
+
+    <div class="pack-card">
+      <div class="diamond-count">2,180 💎</div>
+      <div class="price">৳ ২,২৫০</div>
+      <div class="bonus">+250 Bonus + Exclusive Skin</div>
+      <button class="btn-primary" style="margin-top:1.5rem; font-size:1.1rem; padding:12px 36px;">
+        Buy Now
+      </button>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div id="calculator">
+    <h2>Diamond Calculator</h2>
+    <p style="margin-bottom:1.5rem; font-size:1.2rem;">Enter amount (৳) to see how many diamonds you'll get</p>
+    <input type="number" id="calc-input" placeholder="Enter amount in BDT..." min="1"/>
+    <div id="result">৳ 0 → 0 💎 + 0 Bonus</div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 FF Diamond Hub • Demo Project Only • Not real transaction • For portfolio use</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script>
+// Particles background
+particlesJS("particles-js", {
+  particles: {
+    number: { value: 70, density: { enable: true, value_area: 800 } },
+    color: { value: ["#00f2ff", "#ff00aa", "#00ff9d"] },
+    shape: { type: "circle" },
+    opacity: { value: 0.5, random: true },
+    size: { value: 3, random: true },
+    line_linked: {
+      enable: true,
+      distance: 140,
+      color: "#00f2ff",
+      opacity: 0.3,
+      width: 1.2
+    },
+    move: {
+      enable: true,
+      speed: 1.8,
+      direction: "none",
+      random: true,
+      attract: { enable: true, rotateX: 800, rotateY: 1600 }
+    }
+  },
+  interactivity: {
+    detect_on: "canvas",
+    events: {
+      onhover: { enable: true, mode: "grab" },
+      resize: true
+    },
+    modes: {
+      grab: { distance: 180, line_linked: { opacity: 0.7 } }
+    }
+  },
+  retina_detect: true
+});
+
+// Live calculator (fake rate ~ 1 BDT = ~0.85 diamond)
+const input = document.getElementById("calc-input");
+const result = document.getElementById("result");
+
+input.addEventListener("input", () => {
+  let val = parseFloat(input.value) || 0;
+  let diamonds = Math.round(val * 0.85);
+  let bonus = Math.floor(diamonds * 0.08);
+  result.innerHTML = `৳ ${val.toLocaleString()} → ${diamonds.toLocaleString()} 💎 + ${bonus} Bonus`;
+});
+</script>
+
 </body>
 </html>
